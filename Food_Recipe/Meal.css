@@ -1,0 +1,15 @@
+
+body{
+  background-color: black;
+}
+
+input{
+  width:20rem;
+  background-color: black;
+  border:none;
+  color:white;
+}
+input:focus{
+  /* border:none; */
+  outline:none;
+}
